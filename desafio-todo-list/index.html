@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Todo List</h1>
+    <hr>
+
+    <p>Tareas</p>
+
+    <div class="agregar">
+      <input type="text" id="nuevaTarea">
+      <button id="btnAgregar">Agregar</button>
+    </div>
+
+    <div class="contenido">
+      <div class="resumen">
+        <p>Total: <span id="total">0</span></p>
+        <p>Listas: <span id="realizadas">0</span></p>
+      </div>
+
+      <div class="tareas">
+        <div class="titulos">
+          <strong>ID</strong>
+          <strong>Tarea</strong>
+        </div>
+
+        <div id="listaTareas"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.container {
+  width: 700px;
+  margin: 50px auto;
+  background-color: #e8e8e8;
+  padding: 25px;
+  border: 1px solid #999;
+}
+
+h1 {
+  margin: 0;
+}
+
+.agregar {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+}
+
+#btnAgregar {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 4px;
+}
+
+.contenido {
+  display: flex;
+  margin-top: 25px;
+}
+
+.resumen {
+  width: 30%;
+}
+
+.tareas {
+  width: 70%;
+}
+
+.titulos {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  margin-bottom: 10px;
+}
+
+.tarea {
+  display: grid;
+  grid-template-columns: 50px 1fr 30px 30px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.eliminar {
+  border: none;
+  background-color: transparent;
+  color: red;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.completada {
+  text-decoration: line-through;
+  color: gray;
+}
